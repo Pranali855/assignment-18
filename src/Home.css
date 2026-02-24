@@ -1,0 +1,41 @@
+.container{
+    background-color: rgb(181, 181, 255);
+    min-height: 100vh;
+    margin: 0;
+}
+
+.heading{
+    color: rgb(2, 2, 75);
+     margin: 0;
+     text-align: center;
+     padding:20px;
+}
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero-title {
+  color: rgb(2, 2, 75);
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.hero-subtitle {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.book-btn {
+  padding: 12px 25px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  background-color: rgb(2, 2, 75);
+  color: white;
+  cursor: pointer;
+}
+
+.book-btn:hover {
+  background-color: rgb(40, 40, 120);
+}
