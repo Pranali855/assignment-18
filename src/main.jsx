@@ -9,12 +9,14 @@ const root = createRoot(document.getElementById("root"));
 
 const path = window.location.pathname;
 
-console.log ("Current path:",path);
+console.log("Current path:", path);
 
 if (path === "/") {
   root.render(<Home />);
 } else if (path === "/about") {
   root.render(<About />);
-}else if (path === "/contact") {
+} else if (path === "/contact") {
   root.render(<Contact />);
+} else {
+  root.render(<Home />);
 }
